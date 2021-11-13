@@ -4,4 +4,4 @@ To downgrade Android Auto, do as follows:
 - Download an older version manually from a trusted site like APKMirror https://www.apkmirror.com/apk/google-inc/android-auto/
 - Between all the versions, **choose one that ends with the same number of the one you had before**
 - Install the APK you've just downloaded
-- Go to Play Store, find Android Auto, and on the top right menu choose to disable automatic updates
+- Go to Play Store, find Android Auto (do not choose Android Auto for phone's screen), and on the top right menu choose to disable automatic updates
